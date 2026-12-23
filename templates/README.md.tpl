@@ -15,15 +15,13 @@
   "days_until_birthday": _{_{days_until}_}_,
   "location": "Candler, NC",
   "languages": [],
-  "learning": ["Crystal", "D", "Scala"],
+  "learning": ["Go"],
   "interests": [
     "Programming",
-    "Technology",
-    "Quantum Physics/Mechanics",
-    "Particle Physics"
+    "Technology"
   ],
   "os": {
-    "current": "Kubuntu 26.04",
+    "current": "Bluefin Linux",
     "hate": [
       "Windows",
       "Omarchy Linux"
