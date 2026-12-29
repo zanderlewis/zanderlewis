@@ -12,7 +12,7 @@
 {
   "name": "Zander Lewis",
   "age": 18,
-  "days_until_birthday": 260,
+  "days_until_birthday": 259,
   "location": "Candler, NC",
   "languages": [],
   "learning": ["Go"],
